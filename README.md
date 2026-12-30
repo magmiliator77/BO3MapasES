@@ -1,8 +1,8 @@
-# BO3 Mapas ES
+# <img src="icono.png" width="48" height="48" alt="ES"> BO3 Mapas ES
 
 **[Descargar BO3MapasES.exe para Windows](https://github.com/magmiliator77/BO3MapasES/releases/latest/download/BO3MapasES.exe)** · [Ver versiones](https://github.com/magmiliator77/BO3MapasES/releases)
 
-Inicia sesión en GitHub con una cuenta que tenga acceso a este repositorio privado. Solo necesitas el archivo `.exe`.
+Completa los archivos de idioma que faltan en mapas de Zombies de Black Ops III. Descarga el archivo `.exe` y ábrelo en Windows.
 
 ## Primer uso
 
